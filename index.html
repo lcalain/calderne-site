@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calderne</title>
+<meta name="description" content="Calderne. Océan Austral, 1925.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0e15">
+<!-- Pas d'icône pour l'instant : cette ligne évite que le navigateur en réclame une. -->
+<link rel="icon" href="data:,">
+<link rel="preload" href="polices/IMFeENrm28P.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<!-- Sans JavaScript, le fond « les deux » en image fixe (rendue par fond.js ; chargée seulement dans ce cas). -->
+<noscript><style>
+  .fond { background: #0a0e15 url("fonds/les-deux.jpg") center / cover no-repeat; }
+  @media (max-aspect-ratio: 4/5) { .fond { background-image: url("fonds/les-deux-en-hauteur.jpg"); } }
+</style></noscript>
+</head>
+<body>
+<!-- Le fond, derrière le titre (fond.js) : la mer de brume, le fanal sous l'eau ou la carte à l'encre. -->
+<div class="fond" id="fond" aria-hidden="true"></div>
+<main class="scene">
+  <div class="titre" id="titre">
+    <h1 class="ligne ligne-nom">Calderne</h1>
+    <p class="ligne ligne-bientot" lang="en">Coming Soon</p>
+    <canvas class="blob" id="blob" aria-hidden="true"></canvas>
+  </div>
+  <p class="lieu">Océan Austral · 1925</p>
+  <!-- Les mentions légales, que la loi demande : un tout petit lien, sans effet (carte #101). -->
+  <a class="mentions" href="mentions-legales.html">Mentions légales</a>
+</main>
+<script src="fond.js" defer></script>
+<script src="blob-enveloppe.js" defer></script>
+</body>
+</html>
